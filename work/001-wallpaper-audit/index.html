@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A $99 wallpaper sample-book audit for independent showrooms. See which pattern codes still appear in supplier catalogs.">
+  <title>Wallpaper Catalog Audit | WebsMake Co</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:light;--paper:#f9f7f2;--ink:#222b26;--muted:#54605a;--green:#214c3e;--line:#d9ddd4;--card:#fffdfa;--serif:"Instrument Serif",Georgia,serif}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif}
+    a{color:var(--green);text-underline-offset:.2em}
+    :focus-visible{outline:3px solid #8e532f;outline-offset:4px}
+    .wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+    header{border-bottom:1px solid var(--line)}
+    nav{min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{color:var(--ink);font-weight:700;text-decoration:none;letter-spacing:-.03em}
+    .nav-link{font-size:15px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr .92fr;align-items:center;gap:56px;padding-block:94px}
+    .kicker{font-size:14px;font-weight:700;margin:0 0 14px;color:var(--green)}
+    h1,h2{font-family:var(--serif);font-weight:400;line-height:.98;letter-spacing:-.035em;margin:0}
+    h1{font-size:clamp(58px,7.3vw,104px);max-width:660px}
+    h1 em{color:var(--green)}
+    h2{font-size:clamp(42px,5vw,66px)}
+    h3{font-size:18px;line-height:1.25;margin:0 0 8px}
+    .lede{font-size:19px;max-width:480px;color:var(--muted);margin:24px 0 26px}
+    .button{display:inline-block;border:1px solid var(--green);border-radius:7px;background:var(--green);color:white;font-weight:700;padding:12px 18px;text-decoration:none;cursor:pointer}
+    .button:hover{background:#15392d}
+    .sample{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 22px 55px #222b2612;overflow:hidden}
+    .swatch{height:146px;background:#254c3e;background-image:repeating-linear-gradient(112deg,#fff0 0 13px,#d8e4cc55 14px 15px,#fff0 16px 28px),repeating-linear-gradient(68deg,#fff0 0 13px,#d8e4cc45 14px 15px,#fff0 16px 28px)}
+    figcaption{padding:20px 22px 0;font-size:19px;font-weight:700}
+    .sample p{margin:2px 22px 18px;color:var(--muted);font-size:14px}
+    table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}
+    th,td{padding:11px 13px;border-top:1px solid var(--line);vertical-align:top}
+    th:first-child,td:first-child{padding-left:22px}
+    th{color:var(--muted);font-weight:600}
+    .status{font-weight:600;color:var(--green)}
+    .action{color:#784b2c}
+    .service{border-top:1px solid var(--line);padding-block:64px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:27px}
+    .steps article{border-top:2px solid var(--line);padding-top:18px}
+    .steps p{color:var(--muted);margin:0}
+    .request{display:grid;grid-template-columns:.85fr 1fr;align-items:start;gap:55px;border-top:1px solid var(--line);padding-block:64px}
+    .request .lede{margin-bottom:12px}
+    .request-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+    .request-card p{color:var(--muted);margin:0 0 16px}
+    footer{border-top:1px solid var(--line);color:var(--muted);padding-block:24px}
+    @media(max-width:760px){.wrap{width:min(100% - 32px,1120px)}.hero,.request{grid-template-columns:1fr;gap:30px;padding-block:48px}.steps{grid-template-columns:1fr;gap:16px}.service{padding-block:48px}.swatch{height:104px}}
+    @media(max-width:380px){h1{font-size:53px}th,td{padding-inline:8px}th:first-child,td:first-child{padding-left:12px}.request-card{padding:16px}}
+  </style>
+</head>
+<body>
+  <header id="top">
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="#top">WebsMake Co</a>
+      <a class="nav-link" href="#how-it-works">How it works</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="title">
+      <div>
+        <p class="kicker">Wallpaper catalog audit</p>
+        <h1 id="title">See which swatches <em>are still listed.</em></h1>
+        <p class="lede">Send pattern codes from your showroom’s sample books. We check supplier catalogs and return a searchable sheet your team can use at the counter.</p>
+        <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfQ3d1tv8aN6XV5gI_D4yGm_SzomT_QhSTOXowssquafk0ylg/viewform">Request the $99 pilot</a>
+      </div>
+      <figure class="sample">
+        <div class="swatch" aria-hidden="true"></div>
+        <figcaption>See what the report looks like</figcaption>
+        <p>Illustrative sample with fictional codes</p>
+        <table>
+          <thead><tr><th scope="col">Pattern</th><th scope="col">Catalog status</th><th scope="col">Showroom action</th></tr></thead>
+          <tbody>
+            <tr><td>DEMO-102</td><td class="status">Listed</td><td>Confirm stock at order</td></tr>
+            <tr><td>DEMO-208</td><td class="status action">Discontinued</td><td>Flag the swatch</td></tr>
+            <tr><td>DEMO-313</td><td class="status action">Needs confirmation</td><td>Call the supplier</td></tr>
+          </tbody>
+        </table>
+      </figure>
+    </section>
+    <section class="service" id="how-it-works" aria-labelledby="service-title">
+      <div class="wrap">
+        <h2 id="service-title">From sample book to spreadsheet</h2>
+        <div class="steps">
+          <article><h3>Send your pattern codes</h3><p>Start with up to three books and 50 unique codes total. A list or clear photos of the product labels works.</p></article>
+          <article><h3>We check the supplier</h3><p>We record public catalog listings and discontinuation notices, with the source and date for each check.</p></article>
+          <article><h3>Get a report your team can filter</h3><p>See which swatches to flag and which codes need a supplier call. Confirm live stock with the supplier before ordering.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="request wrap" id="request" aria-labelledby="request-title">
+      <div>
+        <p class="kicker">One-time pilot</p>
+        <h2 id="request-title">Request your $99 audit</h2>
+        <p class="lede">Tell us what you want checked. We’ll confirm the scope and timing by email before you commit.</p>
+      </div>
+      <div class="request-card">
+        <h3>What to have ready</h3>
+        <p>Your business name, supplier or book names, and any pattern codes you want checked.</p>
+        <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfQ3d1tv8aN6XV5gI_D4yGm_SzomT_QhSTOXowssquafk0ylg/viewform">Open the request form</a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">WebsMake Co</div></footer>
+</body>
+</html>
