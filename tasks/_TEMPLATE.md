@@ -1,5 +1,5 @@
 Status: open
-Owner: user
+Owner: none
 Created: YYYY-MM-DD
 Updated: YYYY-MM-DD
 

@@ -2,7 +2,11 @@
 
 @AGENTS.md
 
-All rules in `AGENTS.md` apply to Claude too. On top of them, Claude is the **final reviewer and editor**.
+All rules in `AGENTS.md` apply to Claude too. On top of them, Claude Code is the **final reviewer and editor**.
+
+## Bringing in a chat draft (HANDOFF.md Path B)
+
+When the user pastes a chat assistant's reply: save its files in `work/<task-id>/` on a `task/<task-id>` branch, paste its Results block into the task file, set `Owner:` to that assistant and `Status: review`, then do the final review below.
 
 ## Final review, for tasks in `Status: review`
 

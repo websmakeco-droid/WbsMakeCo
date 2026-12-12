@@ -5,8 +5,8 @@ Read this before touching anything in this repo. It applies to every AI assistan
 ## The setup
 
 - **The user** owns this repo. They post tasks and ideas, and they're the only one who marks a task `done`.
-- **Drafting assistants** (ChatGPT, Cowork, Codex and others) pick up open tasks and make the first version.
-- **Claude** does the final review: checks the work, fixes and polishes it, and delivers it to the user. See `CLAUDE.md`.
+- **Drafting assistants** (ChatGPT, Claude chat, Cowork, Codex and others) pick up open tasks and make the first version.
+- **Claude Code** (the Claude that works in this repo on the user's computer) does the final review: checks the work, fixes and polishes it, and delivers it to the user. See `CLAUDE.md`. Nobody reviews their own draft.
 
 ## Where things go
 
@@ -20,17 +20,19 @@ Every task file starts with these plain lines (no YAML, so every tool reads them
 
 ```
 Status: open | in-progress | review | blocked | done
-Owner: user | claude | chatgpt | cowork | codex | <other>
+Owner: none | user | claude-code | claude-chat | chatgpt | cowork | codex | <other>
 Created: YYYY-MM-DD
 Updated: YYYY-MM-DD
 ```
+
+Use the names from this list for `Owner:` and in Results blocks. `none` means nobody has claimed it yet.
 
 Then the sections: **Goal**, **Acceptance criteria**, **Notes**, **Results**. Copy `tasks/_TEMPLATE.md`.
 
 ## Status rules
 
-- `open`: nobody has it. Anyone may claim it.
-- `in-progress`: someone is working on it. Don't take a task someone else owns.
+- `open`: nobody has it (`Owner: none`). Anyone may claim it.
+- `in-progress`: someone is working on it. Don't take a task another assistant owns.
 - `review`: draft is done and waiting for Claude's final review.
 - `blocked`: stuck. Write why in **Notes** and what you need.
 - `done`: **only the user** sets this.
@@ -44,7 +46,7 @@ See `HANDOFF.md`. It covers assistants that can write to the repo and chat assis
 ## Hard rules
 
 - **No secrets in files.** Never write passwords, API keys, tokens, or email addresses into this repo.
-- **Don't push straight to `main`.** Work on a branch named `task/<task-id>` and open a pull request, or hand the draft to the user to add.
+- **Don't push straight to `main`.** Work on a branch named `task/<task-id>` and open a pull request. Read-only chats hand the draft to the user instead, and Claude Code adds it on a branch.
 - **Don't delete other people's work.** If something looks wrong, say so in the task's **Notes**.
 - **Stay in scope.** Do what the task asks. Put extra ideas in `IDEAS.md` instead of building them.
 - **Write plainly.** Short sentences. The user reads these files too.
